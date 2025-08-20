@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Analytics Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navigation-bar">
+        <div class="container">
+            <div class="nav-header">
+                <span class="nav-title">AnalyticsPro</span>
+            </div>
+            <div class="nav-menu">
+                <a href="dashboard.html" class="nav-item active">Dashboard</a>
+                <a href="vendas.html" class="nav-item">Vendas</a>
+                <a href="relatorios.html" class="nav-item">Relatórios</a>
+                <a href="settings.html" class="nav-item">Configurações</a>
+            </div>
+            <button class="menu-toggle">☰</button>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <!-- Page Header -->
+            <div class="page-header">
+                <h1 class="page-title">Dashboard Analytics</h1>
+                <p class="page-description">Visão geral das métricas e desempenho do seu negócio</p>
+            </div>
+
+            <!-- Stats Cards -->
+            <div class="stats-grid">
+                <div class="stats-card">
+                    <div>
+                        <div class="stats-title">Usuários Ativos</div>
+                        <div class="stats-value">12.345</div>
+                        <div class="stats-change positive">
+                            <span>+8%</span>
+                        </div>
+                    </div>
+                    <div class="stats-icon-wrapper">
+                        <svg class="icon" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M10 0a10 10 0 100 20 10 10 0 000-20zM5 10h10v2H5v-2z"/>
+                        </svg>
+                    </div>
+                </div>
+
+                <div class="stats-card">
+                    <div>
+                        <div class="stats-title">Novas Vendas</div>
+                        <div class="stats-value">1.234</div>
+                        <div class="stats-change negative">
+                            <span>-3%</span>
+                        </div>
+                    </div>
+                    <div class="stats-icon-wrapper">
+                        <svg class="icon" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M10 0a10 10 0 100 20 10 10 0 000-20zM5 10h10v2H5v-2z"/>
+                        </svg>
+                    </div>
+                </div>
+
+                <div class="stats-card">
+                    <div>
+                        <div class="stats-title">Receita</div>
+                        <div class="stats-value">R$ 56.789</div>
+                        <div class="stats-change positive">
+                            <span>+12%</span>
+                        </div>
+                    </div>
+                    <div class="stats-icon-wrapper">
+                        <svg class="icon" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M10 0a10 10 0 100 20 10 10 0 000-20zM5 10h10v2H5v-2z"/>
+                        </svg>
+                    </div>
+                </div>
+
+                <div class="stats-card">
+                    <div>
+                        <div class="stats-title">Feedback</div>
+                        <div class="stats-value">245</div>
+                        <div class="stats-change positive">
+                            <span>+5%</span>
+                        </div>
+                    </div>
+                    <div class="stats-icon-wrapper">
+                        <svg class="icon" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M10 0a10 10 0 100 20 10 10 0 000-20zM5 10h10v2H5v-2z"/>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Charts -->
+            <div class="charts-activities-grid">
+                <div class="chart-card">
+                    <canvas id="lineChart"></canvas>
+                </div>
+
+                <div class="chart-card">
+                    <canvas id="doughnutChart"></canvas>
+                </div>
+            </div>
+
+            <!-- Activities & Tasks -->
+            <div class="tasks-notifications-grid">
+                <div class="card">
+                    <div class="card-header">
+                        <h2 class="card-title">Atividades Recentes</h2>
+                    </div>
+                    <div class="card-content activity-list">
+                        <div class="activity-item">
+                            <div class="activity-dot"></div>
+                            <div>
+                                <div class="activity-text"><span class="activity-user">João</span> adicionou uma nova venda</div>
+                                <div class="activity-time">2h atrás</div>
+                            </div>
+                        </div>
+                        <div class="activity-item">
+                            <div class="activity-dot"></div>
+                            <div>
+                                <div class="activity-text"><span class="activity-user">Maria</span> registrou um novo usuário</div>
+                                <div class="activity-time">3h atrás</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-header">
+                        <h2 class="card-title">Tarefas</h2>
+                    </div>
+                    <div class="card-content task-list">
+                        <div class="task-item">
+                            <input type="checkbox" class="task-checkbox" id="task1">
+                            <label for="task1" class="task-label">Revisar métricas do mês</label>
+                        </div>
+                        <div class="task-item completed">
+                            <input type="checkbox" class="task-checkbox" id="task2" checked>
+                            <label for="task2" class="task-label">Enviar relatório semanal</label>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white p-4 text-center text-sm text-gray-600 border-t border-gray-200">
+        &copy; 2025 AnalyticsPro. Todos os direitos reservados.
+    </footer>
+
+    <!-- Chart.js Scripts -->
+    <script>
+        const ctxLine = document.getElementById('lineChart').getContext('2d');
+        const lineChart = new Chart(ctxLine, {
+            type: 'line',
+            data: {
+                labels: ['Jan', 'Fev', 'Mar', 'Abr', 'Mai', 'Jun', 'Jul'],
+                datasets: [{
+                    label: 'Usuários Ativos',
+                    data: [1200, 1500, 1800, 2000, 2200, 2400, 2600],
+                    borderColor: '#3182ce',
+                    backgroundColor: 'rgba(49,130,206,0.1)',
+                    tension: 0.3,
+                    fill: true,
+                    pointRadius: 4
+                }]
+            },
+            options: {
+                responsive: true,
+                plugins: {
+                    legend: { display: true, position: 'top' }
+                }
+            }
+        });
+
+        const ctxDoughnut = document.getElementById('doughnutChart').getContext('2d');
+        const doughnutChart = new Chart(ctxDoughnut, {
+            type: 'doughnut',
+            data: {
+                labels: ['Desktop', 'Mobile', 'Tablet'],
+                datasets: [{
+                    data: [55, 35, 10],
+                    backgroundColor: ['#3182ce', '#48bb78', '#ecc94b']
+                }]
+            },
+            options: {
+                responsive: true,
+                plugins: { legend: { position: 'bottom' } }
+            }
+        });
+
+        // Mobile Menu Toggle
+        const toggleBtn = document.querySelector('.menu-toggle');
+        const navMenu = document.querySelector('.nav-menu');
+        toggleBtn.addEventListener('click', () => navMenu.classList.toggle('open'));
+    </script>
+</body>
+</html>

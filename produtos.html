@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Produtos - Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   <!-- Navigation -->
+    <nav class="navigation-bar">
+        <div class="container">
+            <div class="nav-header">
+                <span class="nav-title">Meu Sistema</span>
+            </div>
+            <div class="nav-menu">
+                <a href="dashboard.html" class="nav-item active">Dashboard</a>
+                <a href="produtos.html" class="nav-item">Produtos</a>
+                <a href="pedidos.html" class="nav-item">Pedidos</a>
+                <a href="settings.html" class="nav-item">Configurações</a>
+            </div>
+            <button class="menu-toggle">☰</button>
+        </div>
+    </nav>
+
+    <!-- Conteúdo Principal -->
+    <main class="main-content">
+        <div class="container">
+            <!-- Título -->
+            <div class="page-header">
+                <h1 class="page-title">Produtos</h1>
+                <p class="page-description">Gerencie todos os produtos cadastrados no sistema.</p>
+            </div>
+
+            <!-- Cards de Destaque -->
+            <div class="stats-grid">
+                <div class="stats-card">
+                    <div>
+                        <p class="stats-title">Total de Produtos</p>
+                        <p class="stats-value">150</p>
+                    </div>
+                    <div class="stats-icon-wrapper">
+                        <svg class="icon" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M3 3h14v14H3V3z"/>
+                        </svg>
+                    </div>
+                </div>
+                <div class="stats-card">
+                    <div>
+                        <p class="stats-title">Produtos em Estoque</p>
+                        <p class="stats-value">120</p>
+                    </div>
+                    <div class="stats-icon-wrapper">
+                        <svg class="icon" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M3 3h14v14H3V3z"/>
+                        </svg>
+                    </div>
+                </div>
+                <div class="stats-card">
+                    <div>
+                        <p class="stats-title">Produtos Esgotados</p>
+                        <p class="stats-value">30</p>
+                    </div>
+                    <div class="stats-icon-wrapper">
+                        <svg class="icon" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M3 3h14v14H3V3z"/>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tabela de Produtos -->
+            <div class="card mt-6">
+                <div class="card-header">
+                    <h2 class="card-title">Lista de Produtos</h2>
+                    <p class="card-description">Detalhes de cada produto cadastrado.</p>
+                </div>
+                <div class="card-content overflow-x-auto">
+                    <table class="w-full">
+                        <thead>
+                            <tr class="bg-gray-100">
+                                <th class="text-left p-3 text-gray-700">Produto</th>
+                                <th class="text-left p-3 text-gray-700">Categoria</th>
+                                <th class="text-left p-3 text-gray-700">Preço</th>
+                                <th class="text-left p-3 text-gray-700">Estoque</th>
+                                <th class="text-left p-3 text-gray-700">Status</th>
+                                <th class="text-left p-3 text-gray-700">Ações</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr class="border-b">
+                                <td class="p-3 text-gray-600">Notebook Gamer</td>
+                                <td class="p-3 text-gray-600">Eletrônicos</td>
+                                <td class="p-3 text-gray-600">R$ 5.500,00</td>
+                                <td class="p-3 text-gray-600">20</td>
+                                <td class="p-3 text-green-600 font-semibold">Ativo</td>
+                                <td class="p-3">
+                                    <button class="button">Editar</button>
+                                    <button class="button button-danger">Excluir</button>
+                                </td>
+                            </tr>
+                            <tr class="border-b">
+                                <td class="p-3 text-gray-600">Smartphone</td>
+                                <td class="p-3 text-gray-600">Eletrônicos</td>
+                                <td class="p-3 text-gray-600">R$ 2.000,00</td>
+                                <td class="p-3 text-gray-600">0</td>
+                                <td class="p-3 text-red-600 font-semibold">Esgotado</td>
+                                <td class="p-3">
+                                    <button class="button">Editar</button>
+                                    <button class="button button-danger">Excluir</button>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+        </div>
+    </main>
+</body>
+</html>

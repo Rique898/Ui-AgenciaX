@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vendas - Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header / Navegação -->
+    <header class="navigation-bar">
+        <div class="container flex-between">
+            <div class="nav-header">
+                <span class="nav-title">Meu Sistema</span>
+            </div>
+            <div class="nav-menu">
+                <a href="dashboard.html" class="nav-item active">Dashboard</a>
+                <a href="vendas.html" class="nav-item">Vendas</a>
+                <a href="relatorios.html" class="nav-item">Relatórios</a>
+                <a href="settings.html" class="nav-item">Configurações</a>
+            </div>
+            <button class="menu-toggle">☰</button>
+        </div>
+    </header>
+
+    <!-- Conteúdo Principal -->
+    <main class="main-content">
+        <div class="container">
+            <!-- Título da Página -->
+            <div class="page-header">
+                <h1 class="page-title">Vendas</h1>
+                <p class="page-description">Visualize e gerencie todas as vendas do sistema.</p>
+            </div>
+
+            <!-- Cards de Resumo -->
+            <div class="stats-grid">
+                <div class="stats-card">
+                    <div>
+                        <p class="stats-title">Vendas Hoje</p>
+                        <p class="stats-value">R$ 5.230,00</p>
+                        <div class="stats-change positive">
+                            <span>+12%</span>
+                        </div>
+                    </div>
+                    <div class="stats-icon-wrapper">
+                        <svg class="icon" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M3 3h14v14H3V3z"/>
+                        </svg>
+                    </div>
+                </div>
+                <div class="stats-card">
+                    <div>
+                        <p class="stats-title">Vendas Semana</p>
+                        <p class="stats-value">R$ 32.500,00</p>
+                        <div class="stats-change positive">
+                            <span>+8%</span>
+                        </div>
+                    </div>
+                    <div class="stats-icon-wrapper">
+                        <svg class="icon" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M3 3h14v14H3V3z"/>
+                        </svg>
+                    </div>
+                </div>
+                <div class="stats-card">
+                    <div>
+                        <p class="stats-title">Vendas Mês</p>
+                        <p class="stats-value">R$ 125.400,00</p>
+                        <div class="stats-change positive">
+                            <span>+15%</span>
+                        </div>
+                    </div>
+                    <div class="stats-icon-wrapper">
+                        <svg class="icon" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M3 3h14v14H3V3z"/>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tabela de Vendas -->
+            <div class="card">
+                <div class="card-header">
+                    <h2 class="card-title">Lista de Vendas</h2>
+                    <p class="card-description">Confira todas as transações realizadas.</p>
+                </div>
+                <div class="card-content overflow-x-auto">
+                    <table class="w-full">
+                        <thead>
+                            <tr class="bg-gray-100">
+                                <th class="text-left p-3 text-gray-700">ID</th>
+                                <th class="text-left p-3 text-gray-700">Cliente</th>
+                                <th class="text-left p-3 text-gray-700">Produto</th>
+                                <th class="text-left p-3 text-gray-700">Quantidade</th>
+                                <th class="text-left p-3 text-gray-700">Total</th>
+                                <th class="text-left p-3 text-gray-700">Data</th>
+                                <th class="text-left p-3 text-gray-700">Status</th>
+                                <th class="text-left p-3 text-gray-700">Ações</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr class="border-b">
+                                <td class="p-3 text-gray-600">#001</td>
+                                <td class="p-3 text-gray-600">Henrique Silva</td>
+                                <td class="p-3 text-gray-600">Produto A</td>
+                                <td class="p-3 text-gray-600">2</td>
+                                <td class="p-3 text-gray-600">R$ 200,00</td>
+                                <td class="p-3 text-gray-600">19/08/2025</td>
+                                <td class="p-3 text-green-600 font-semibold">Concluída</td>
+                                <td class="p-3">
+                                    <button class="button outline-button px-3 py-1">Ver</button>
+                                </td>
+                            </tr>
+                            <tr class="border-b">
+                                <td class="p-3 text-gray-600">#002</td>
+                                <td class="p-3 text-gray-600">Maria Oliveira</td>
+                                <td class="p-3 text-gray-600">Produto B</td>
+                                <td class="p-3 text-gray-600">1</td>
+                                <td class="p-3 text-gray-600">R$ 150,00</td>
+                                <td class="p-3 text-gray-600">18/08/2025</td>
+                                <td class="p-3 text-yellow-400 font-semibold">Pendente</td>
+                                <td class="p-3">
+                                    <button class="button outline-button px-3 py-1">Ver</button>
+                                </td>
+                            </tr>
+                            <tr class="border-b">
+                                <td class="p-3 text-gray-600">#003</td>
+                                <td class="p-3 text-gray-600">João Santos</td>
+                                <td class="p-3 text-gray-600">Produto C</td>
+                                <td class="p-3 text-gray-600">5</td>
+                                <td class="p-3 text-gray-600">R$ 500,00</td>
+                                <td class="p-3 text-gray-600">17/08/2025</td>
+                                <td class="p-3 text-red-600 font-semibold">Cancelada</td>
+                                <td class="p-3">
+                                    <button class="button outline-button px-3 py-1">Ver</button>
+                                </td>
+                            </tr>
+                            <!-- Mais linhas podem ser adicionadas -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </main>
+</body>
+</html>

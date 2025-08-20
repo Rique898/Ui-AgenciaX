@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clientes - Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gray-50">
+
+    <!-- Navigation -->
+    <nav class="navigation-bar">
+        <div class="container">
+            <div class="nav-header">
+                <span class="nav-title">Dashboard</span>
+            </div>
+            <div class="nav-menu">
+                <a href="dashboard.html" class="nav-item active">Dashboard</a>
+                <a href="produtos.html" class="nav-item">Produtos</a>
+                <a href="pedidos.html" class="nav-item">Pedidos</a>
+                <a href="settings.html" class="nav-item">Configurações</a>
+            </div>
+            <button class="menu-toggle">☰</button>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+
+            <!-- Page Header -->
+            <div class="page-header">
+                <h1 class="page-title">Clientes</h1>
+                <p class="page-description">Gerencie seus clientes, veja detalhes e ações rápidas.</p>
+            </div>
+
+            <!-- Stats Cards -->
+            <div class="stats-grid">
+                <div class="stats-card">
+                    <div>
+                        <div class="stats-title">Total Clientes</div>
+                        <div class="stats-value">1,245</div>
+                    </div>
+                    <div class="stats-icon-wrapper">
+                        <svg class="icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                        </svg>
+                    </div>
+                </div>
+                <div class="stats-card">
+                    <div>
+                        <div class="stats-title">Novos Clientes</div>
+                        <div class="stats-value">245</div>
+                    </div>
+                    <div class="stats-icon-wrapper bg-green-500">
+                        <svg class="icon text-white" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                        </svg>
+                    </div>
+                </div>
+                <div class="stats-card">
+                    <div>
+                        <div class="stats-title">Clientes Ativos</div>
+                        <div class="stats-value">1,012</div>
+                    </div>
+                    <div class="stats-icon-wrapper bg-blue-500">
+                        <svg class="icon text-white" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                        </svg>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Customer Table -->
+            <div class="card">
+                <div class="card-header">
+                    <h2 class="card-title">Lista de Clientes</h2>
+                </div>
+                <div class="card-content overflow-hidden">
+                    <table class="w-full">
+                        <thead class="bg-gray-100">
+                            <tr>
+                                <th class="text-left py-2 px-4 font-medium text-gray-700">Nome</th>
+                                <th class="text-left py-2 px-4 font-medium text-gray-700">Email</th>
+                                <th class="text-left py-2 px-4 font-medium text-gray-700">Telefone</th>
+                                <th class="text-left py-2 px-4 font-medium text-gray-700">Status</th>
+                                <th class="text-left py-2 px-4 font-medium text-gray-700">Ações</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr class="border-b">
+                                <td class="py-2 px-4">Henrique Silva</td>
+                                <td class="py-2 px-4">henrique@email.com</td>
+                                <td class="py-2 px-4">(11) 99999-9999</td>
+                                <td class="py-2 px-4 text-green-600 font-semibold">Ativo</td>
+                                <td class="py-2 px-4">
+                                    <button class="button outline-button">Editar</button>
+                                    <button class="button outline-button">Excluir</button>
+                                </td>
+                            </tr>
+                            <tr class="border-b">
+                                <td class="py-2 px-4">Ana Souza</td>
+                                <td class="py-2 px-4">ana@email.com</td>
+                                <td class="py-2 px-4">(11) 98888-8888</td>
+                                <td class="py-2 px-4 text-red-600 font-semibold">Inativo</td>
+                                <td class="py-2 px-4">
+                                    <button class="button outline-button">Editar</button>
+                                    <button class="button outline-button">Excluir</button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="py-2 px-4">Carlos Lima</td>
+                                <td class="py-2 px-4">carlos@email.com</td>
+                                <td class="py-2 px-4">(11) 97777-7777</td>
+                                <td class="py-2 px-4 text-green-600 font-semibold">Ativo</td>
+                                <td class="py-2 px-4">
+                                    <button class="button outline-button">Editar</button>
+                                    <button class="button outline-button">Excluir</button>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <script>
+        // Toggle menu mobile
+        const toggle = document.querySelector(".menu-toggle");
+        const menu = document.querySelector(".nav-menu");
+        toggle.addEventListener("click", () => menu.classList.toggle("open"));
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pedidos - Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navigation-bar">
+        <div class="container">
+            <div class="nav-header">
+                <span class="nav-title">Meu Sistema</span>
+            </div>
+            <div class="nav-menu">
+                <a href="dashboard.html" class="nav-item active">Dashboard</a>
+                <a href="produtos.html" class="nav-item">Produtos</a>
+                <a href="pedidos.html" class="nav-item">Pedidos</a>
+                <a href="settings.html" class="nav-item">Configurações</a>
+            </div>
+            <button class="menu-toggle">☰</button>
+        </div>
+    </nav>
+
+    <!-- Conteúdo Principal -->
+    <main class="main-content">
+        <div class="container">
+            <!-- Título -->
+            <div class="page-header">
+                <h1 class="page-title">Pedidos</h1>
+                <p class="page-description">Acompanhe todos os pedidos realizados pelos clientes.</p>
+            </div>
+
+            <!-- Cards de Destaque -->
+            <div class="stats-grid">
+                <div class="stats-card">
+                    <div>
+                        <p class="stats-title">Total de Pedidos</p>
+                        <p class="stats-value">320</p>
+                    </div>
+                </div>
+                <div class="stats-card">
+                    <div>
+                        <p class="stats-title">Pedidos Pendentes</p>
+                        <p class="stats-value">45</p>
+                    </div>
+                </div>
+                <div class="stats-card">
+                    <div>
+                        <p class="stats-title">Pedidos Entregues</p>
+                        <p class="stats-value">275</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tabela de Pedidos -->
+            <div class="card mt-6">
+                <div class="card-header">
+                    <h2 class="card-title">Lista de Pedidos</h2>
+                    <p class="card-description">Detalhes completos de cada pedido realizado.</p>
+                </div>
+                <div class="card-content overflow-x-auto">
+                    <table class="w-full">
+                        <thead>
+                            <tr class="bg-gray-100">
+                                <th class="text-left p-3 text-gray-700">Pedido</th>
+                                <th class="text-left p-3 text-gray-700">Cliente</th>
+                                <th class="text-left p-3 text-gray-700">Data</th>
+                                <th class="text-left p-3 text-gray-700">Total</th>
+                                <th class="text-left p-3 text-gray-700">Status</th>
+                                <th class="text-left p-3 text-gray-700">Ações</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr class="border-b">
+                                <td class="p-3 text-gray-600">#00123</td>
+                                <td class="p-3 text-gray-600">Henrique Silva</td>
+                                <td class="p-3 text-gray-600">19/08/2025</td>
+                                <td class="p-3 text-gray-600">R$ 5.500,00</td>
+                                <td class="p-3 text-yellow-400 font-semibold">Pendente</td>
+                                <td class="p-3">
+                                    <button class="button">Ver</button>
+                                    <button class="button button-success">Concluir</button>
+                                </td>
+                            </tr>
+                            <tr class="border-b">
+                                <td class="p-3 text-gray-600">#00124</td>
+                                <td class="p-3 text-gray-600">Maria Oliveira</td>
+                                <td class="p-3 text-gray-600">18/08/2025</td>
+                                <td class="p-3 text-gray-600">R$ 1.200,00</td>
+                                <td class="p-3 text-green-600 font-semibold">Concluído</td>
+                                <td class="p-3">
+                                    <button class="button">Ver</button>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+        </div>
+    </main>
+</body>
+</html>
